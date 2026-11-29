@@ -8,32 +8,62 @@
 </head>
 <body>
 <h1>lifeos-media privacy policy</h1>
-<p>Last updated: 25 November 2026</p>
+<p>Last updated: 30 November 2026</p>
 
-<h2>Who uses it</h2>
-<p>lifeos-media is a private tool used only by its owner, Rajeswaran K. It is not available to anyone else.</p>
+<h2>Who this covers</h2>
+<p>lifeos-media is a private tool run by Rajeswaran K ("I") to prepare and publish social media posts
+for small businesses that ask me to, using their own accounts. It is not offered to the public.</p>
 
-<h2>What Google data it accesses</h2>
-<p>With the owner's permission, it uses the Google Drive API to list and download photos and videos
-from specific folders in the owner's own Google Drive, and to save finished files into another folder
-in that Drive. It does not read email, contacts or any other Google data.</p>
+<h2>What it accesses</h2>
+<ul>
+  <li><strong>Google Drive:</strong> lists and downloads photos and videos from the specific folders
+  each business shares for its posts, saves draft videos to a review folder, and moves them once
+  posted. It does not open other files.</li>
+  <li><strong>Google Sheets:</strong> reads an approvals sheet (who approved which draft) and writes a
+  content calendar (each draft's caption, planned time, status and post links).</li>
+  <li><strong>YouTube (YouTube API Services):</strong> with the channel owner's permission
+  (<code>youtube.upload</code>), uploads approved videos to that owner's channel. It does not read
+  the channel's other videos, comments, subscribers or analytics.</li>
+  <li><strong>Instagram and Facebook (Meta):</strong> with the Page admin's permission, publishes
+  approved videos to that business's Instagram professional account and Facebook Page, and reads back
+  only the upload status and the post's link.</li>
+</ul>
+<p>It does not read email, contacts, messages, or any personal data about followers or viewers.</p>
 
 <h2>How the data is used and stored</h2>
 <ul>
-  <li>Files are copied only to the owner's private storage and used only to prepare the owner's own posts.</li>
-  <li>Data is not sold, shared with third parties, or used for advertising.</li>
-  <li>Data is not used to train or improve general-purpose AI or machine-learning models.</li>
-  <li>Copies are deleted after they are no longer needed; the originals stay in the owner's Drive.</li>
+  <li>Media is used only to prepare and publish that business's own posts.</li>
+  <li>Copies of the media and the drafts are kept in private storage (a private GitHub repository)
+  that only I can access. The originals stay in the business's own Drive.</li>
+  <li>After posting, it keeps a record of each post: the draft name, time, platform and the post's
+  link or ID.</li>
+  <li>Access tokens are stored as encrypted secrets and are never shown or logged.</li>
+  <li>An AI assistant (Claude, by Anthropic) looks at the uploaded photos and videos to plan each
+  draft. It is set so that this content is not used to train AI models.</li>
+  <li>Data is not sold, not shared with anyone else, and not used for advertising or to train
+  general-purpose AI or machine-learning models.</li>
 </ul>
 <p>lifeos-media's use and transfer of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
 including the Limited Use requirements.</p>
 
-<h2>Revoking access</h2>
-<p>Access can be removed at any time at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h2>YouTube</h2>
+<p>lifeos-media uses YouTube API Services. See the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+<a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
 
-<h2>Contact</h2>
-<p>Through the owner's GitHub profile, <a href="https://github.com/Rajeswarankj">github.com/Rajeswarankj</a>.</p>
+<h2>Removing access and deleting data</h2>
+<ul>
+  <li>Google and YouTube access can be removed at any time at
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and through
+  the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</li>
+  <li>Facebook and Instagram access can be removed in Facebook under Settings, Business integrations.</li>
+  <li>To have your media, drafts and post records deleted from lifeos-media's storage, contact me.
+  I will delete them within 30 days. Posts already published stay on your accounts until you delete them there.</li>
+</ul>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date above changes with it.</p>
+<p>Contact: Rajeswaran K, through <a href="https://github.com/Rajeswarankj">github.com/Rajeswarankj</a>.</p>
 </body>
 </html>
